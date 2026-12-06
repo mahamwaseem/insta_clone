@@ -1,11 +1,12 @@
 import 'dart:async';
 
 import 'package:flutter/material.dart';
-import 'package:flutter/widgets.dart';
+
 import 'package:insta_clone/Screens/login/loginscreen.dart';
 import 'package:insta_clone/Widgets/uihelper.dart';
 
 class Splashscreen extends StatefulWidget {
+  const Splashscreen({super.key});
   @override
   State<Splashscreen> createState() => _SplashscreenState();
 }
@@ -29,9 +30,15 @@ class _SplashscreenState extends State<Splashscreen> {
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
-            UiHelper.CustomImage(imgurl: "logo.png"),
-            SizedBox(height: 10),
-            UiHelper.CustomImage(imgurl: "instagram.jfif"),
+            UiHelper.customImage(
+              imgurl: "logo.png",
+              height: 90,
+              width: 90,
+              cacheWidth: 270,
+              cacheHeight: 270,
+            ),
+            SizedBox(height: 16),
+            UiHelper.customImage(imgurl: "insta.jpg", height: 48, width: 140),
           ],
         ),
       ),
