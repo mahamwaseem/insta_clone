@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:insta_clone/Screens/Signup/signupscreen.dart';
 import 'package:insta_clone/Widgets/uihelper.dart';
 
 class LoginScreen extends StatefulWidget {
@@ -33,7 +34,7 @@ class _LoginScreenState extends State<LoginScreen> {
                 tohide: false,
                 textinputtype: TextInputType.emailAddress,
               ),
-              SizedBox(height: 15),
+              SizedBox(height: 10),
               UiHelper.customerTextField(
                 controller: passwordController,
                 text: "Password",
@@ -82,7 +83,17 @@ class _LoginScreenState extends State<LoginScreen> {
                     "Don't have an account?",
                     style: TextStyle(fontSize: 14, color: Colors.white),
                   ),
-                  UiHelper.customTextButton(text: "Sign Up", callback: () {}),
+                  UiHelper.customTextButton(
+                    text: "Sign Up",
+                    callback: () {
+                      Navigator.pushReplacement(
+                        context,
+                        MaterialPageRoute(
+                          builder: ((context) => SignUpScreen()),
+                        ),
+                      );
+                    },
+                  ),
                 ],
               ),
             ],
