@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:insta_clone/Screens/Signup/signupscreen.dart';
+import 'package:insta_clone/Screens/bottomnav/bottomnav.dart';
 import 'package:insta_clone/Widgets/uihelper.dart';
 
 class LoginScreen extends StatefulWidget {
@@ -54,7 +55,17 @@ class _LoginScreenState extends State<LoginScreen> {
                 ],
               ),
               SizedBox(height: 10),
-              UiHelper.customButton(callback: () {}, buttonname: "Log In"),
+              UiHelper.customButton(
+                callback: () {
+                  Navigator.pushReplacement(
+                    context,
+                    MaterialPageRoute(
+                      builder: ((context) => BottomNavScreen()),
+                    ),
+                  );
+                },
+                buttonname: "Log In",
+              ),
               SizedBox(height: 20),
               Row(
                 mainAxisAlignment: MainAxisAlignment.center,
