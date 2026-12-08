@@ -38,7 +38,11 @@ class _SplashscreenState extends State<Splashscreen> {
               cacheHeight: 270,
             ),
             SizedBox(height: 16),
-            UiHelper.customImage(imgurl: "insta.jpg", height: 48, width: 140),
+            UiHelper.customImage(
+              imgurl: "instagram.png",
+              height: 48,
+              width: 140,
+            ),
           ],
         ),
       ),
